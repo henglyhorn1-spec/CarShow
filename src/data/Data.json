@@ -1,0 +1,272 @@
+[
+    {
+        "id": 1,
+        "name": "Camry 2.5 HEV",
+        "brand": "Toyota",
+        "year": 2024,
+        "price": 46000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/Fy2NNXw2tohQJk1S_-k6E0TCdlYmjcQXkxqhk4kngjE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aGVhZGxpZ2h0bWFn/LmNvbS9obG13cC93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNC8x/MS9Ub3lvdGFfQ2Ft/cnlfSEVWX1ByZW1p/dW1fbHV4dXJ5X0V4/dGVyaW9yXzQ5Lmpw/Zw"
+    },
+    {
+        "id": 2,
+        "name": "Corolla Cross",
+        "brand": "Toyota",
+        "year": 2024,
+        "price": 34000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/5xixDl0Vn13Wy85nm8Mh7x4D4A0unUb71d3kI4fz7WE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8yMDI2/LXRveW90YS1jb3Jv/bGxhY3Jvc3MteGxl/LWF3ZC1zb3VscmVk/Y3J5c3RhbC0wMTgt/NjhkMmFlNjg2NmU3/MS5qcGc_Y3JvcD0x/eHc6MXhoO2NlbnRl/cix0b3A"
+    },
+    {
+        "id": 3,
+        "name": "Fortuner",
+        "brand": "Toyota",
+        "year": 2023,
+        "price": 58000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/LENaG8EkyxIrygS57hzNzwqbNYMhHgbF089983SSNUk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZWNkbi56aWd3aGVl/bHMuYWUvbGFyZ2Uv/Z2FsbGVyeS9leHRl/cmlvci80MC80MjQv/dG95b3RhLWZvcnR1/bmVyLWZyb250LW1l/ZGl1bS12aWV3LTY1/NjE0My5qcGc_dHI9/dy05MzA"
+    },
+    {
+        "id": 4,
+        "name": "Hilux Revo",
+        "brand": "Toyota",
+        "year": 2023,
+        "price": 38000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/Ysr7llkvFfVTte6E2zoyiLN4IOLYkP3x6s2pqsKZwa8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYWNo/ZTIucGFrd2hlZWxz/LmNvbS9zeXN0ZW0v/Y2FyX2dlbmVyYXRp/b25fcGljdHVyZXMv/MTY5NTYvb3JpZ2lu/YWwvRnJvbnRfVmll/dy5qcGc_MTc3MjE2/NTg5MQ"
+    },
+    {
+        "id": 5,
+        "name": "Land Cruiser Prado",
+        "brand": "Toyota",
+        "year": 2022,
+        "price": 78000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/VE1sZwIZUJpdglWJLlwmSbpWUK7eBTkLx1VjSGKkO6k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYXJz/YWxlcy5weGNydXNo/Lm5ldC9nZW5lcmFs/L2Nhci9zcGVjL1Mw/MDBERzc4LmpwZz93/aWR0aD02MTgmaGVp/Z2h0PTQxMiZ3YXRl/cm1hcms9NzAxNDM2/OTY4"
+    },
+    {
+        "id": 6,
+        "name": "Vios",
+        "brand": "Toyota",
+        "year": 2023,
+        "price": 22000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/2jEnd9yQVTurdw26f-oH9-JAuEKvc8gGWfTY_fkJHEg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wYXVs/dGFuLm9yZy9pbWFn/ZS8yMDIzLzA1LzIw/MjMtVG95b3RhLVZp/b3MtZmFjZWxpZnQt/VmlldG5hbS1sYXVu/Y2gtMS02MzB4MzMw/LmpwZw"
+    },
+    {
+        "id": 7,
+        "name": "RX 350",
+        "brand": "Lexus",
+        "year": 2022,
+        "price": 98000,
+        "warranty": "4 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/Tr355fVgloXHjLoszxzxTB9Cm3SN0OQ_jfi-ftuWbz0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF0/Zm9ybS5jc3RhdGlj/LWltYWdlcy5jb20v/eGxhcmdlL2luL3Yy/L3N0b2NrX3Bob3Rv/cy84ODFjMWJlYi05/ZWQ2LTQ1OGItYTNk/Mi0zZmUyNDg5YjYx/ZWYvNmZkMDE1MWUt/Yzg2ZC00NzllLWEz/YWYtYWY3Y2U2NDMy/ZWIwLnBuZw"
+    },
+    {
+        "id": 8,
+        "name": "NX 300",
+        "brand": "Lexus",
+        "year": 2021,
+        "price": 62000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/3YeIdDMHEvn3tab8aCLcKUj1nVwg-2kXUiHrP6Nw9Ps/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaXBz/LmhlYXJzdGFwcHMu/Y29tL2htZy1wcm9k/L2ltYWdlcy8yMDIx/LWxleHVzLW54LW1t/cC0xLTE1OTY1NjQx/NDEuanBnP2Nyb3A9/MC45MzN4dzowLjc4/NHhoOzAuMDQ0OXh3/LDAuMjE2eGgmcmVz/aXplPTE2MDA6Kg"
+    },
+    {
+        "id": 9,
+        "name": "LX 570",
+        "brand": "Lexus",
+        "year": 2020,
+        "price": 135000,
+        "warranty": "2 years / 50,000 km",
+        "imageUrl": "https://imgs.search.brave.com/RaX0uvfmX8rdzWwuMXJ0KclC4TlV7BAyxFZOmIOKguE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cy13/ZXN0LTIuZ3JhcGhh/c3NldHMuY29tL0FM/eGpaZHRRSVFPdWRy/emVPNmhTZ3ovUVd0/b2lXSzVRMks0Z0RX/cm5qbXY"
+    },
+    {
+        "id": 10,
+        "name": "LX 600",
+        "brand": "Lexus",
+        "year": 2023,
+        "price": 210000,
+        "warranty": "4 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/30rZVUKZx4KeD1Ff0csf2-_8br-Jp50MobuddhwX3wA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4t/ZmFzdGx5LnRoZXRy/dXRoYWJvdXRjYXJz/LmNvbS9tZWRpYS8y/MDIzLzEwLzEyLzEz/MjExLzIwMjMtbGV4/dXMtbHgtNjAwLXJl/dmlldy10aGUtY2hh/dWZmZXVyZWQtbGFu/ZC1jcnVzaGVyLmpw/Zz9zaXplPTcyMHg4/NDUmbm9jcm9wPTE"
+    },
+    {
+        "id": 11,
+        "name": "ES 300h",
+        "brand": "Lexus",
+        "year": 2022,
+        "price": 72000,
+        "warranty": "4 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/27OI4GdgVnx4uZ3jgsPA1FffiR_WYTLZtU0KFuwT99o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF0/Zm9ybS5jc3RhdGlj/LWltYWdlcy5jb20v/eGxhcmdlL2luL3Yy/L3N0b2NrX3Bob3Rv/cy9mZmVhZDE1MC1h/ZmE2LTQ4MmItYTEy/NS1lZWQ5NmNiM2I0/NzMvYjBlMjdkZWMt/NGJmZS00MTZjLWEz/NzgtYjA3NDk5N2Zl/MThiLnBuZw"
+    },
+    {
+        "id": 12,
+        "name": "RX 350h",
+        "brand": "Lexus",
+        "year": 2023,
+        "price": 115000,
+        "warranty": "4 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/7P5gndU1FCs4bx_WOusRt6RH7BFhWBNyLpEGpoKt2hE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tb3Rv/cmlsbHVzdHJhdGVk/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8xMS8yMDIz/LUxleHVzLVJYMzUw/aC02LmpwZw"
+    },
+    {
+        "id": 13,
+        "name": "Ranger Wildtrak",
+        "brand": "Ford",
+        "year": 2023,
+        "price": 48000,
+        "warranty": "5 years / 150,000 km",
+        "imageUrl": "https://imgs.search.brave.com/PWloX-pHVxAE7jh2Z7U8sdoIS0nEeDU0p43BgFLoLT4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hdXRv/LWFuZC1nZW5lcmFs/LXNlcnZpY2VzLXB0/eS1sdGQuYnluZGVy/LmNvbS9hc3NldC9i/MTI0ZGU4Mi1hMzBm/LTQ2Y2ItYmM2ZC01/OTA2MTU0NWM4OWEv/MjAyMy0wOS1mb3Jk/LXJhbmdlci13aWxk/dHJhay14LTIwMjMt/MTgtanBn"
+    },
+    {
+        "id": 14,
+        "name": "Ranger XLT",
+        "brand": "Ford",
+        "year": 2023,
+        "price": 40000,
+        "warranty": "5 years / 150,000 km",
+        "imageUrl": "https://imgs.search.brave.com/OpcbS0SgR3MWqOeWMB0H8ECujdH4wnIVIJyjjHd30mg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY2FyZXhwZXJ0/LmNvbS5hdS9yZXNp/emUvOTYwLy0vY21z/L3YxL21lZGlhLzIw/MjMtMDUtMjAyMy1m/b3JkLXJhbmdlci14/bHQtcmV2aWV3LTcy/LmpwZw"
+    },
+    {
+        "id": 15,
+        "name": "Ranger Raptor",
+        "brand": "Ford",
+        "year": 2024,
+        "price": 72000,
+        "warranty": "5 years / 150,000 km",
+        "imageUrl": "https://imgs.search.brave.com/ImvoUC0G-Il45r9pUPoRhztK3gdlLkLvBdWmWV45EG0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwLmNhcmJ1enpp/bWFnZXMuY29tL3dv/cmRwcmVzcy93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNC8wMy8x/MTM1Mjk4LTEuanBn/P3E9NTAmZml0PWNv/bnRhaW4mdz0xMTUw/Jmg9NjUwJmRwcj0x/LjU"
+    },
+    {
+        "id": 16,
+        "name": "Everest Titanium",
+        "brand": "Ford",
+        "year": 2023,
+        "price": 62000,
+        "warranty": "5 years / 150,000 km",
+        "imageUrl": "https://imgs.search.brave.com/Za1tledt-ObXnSjgNSd4gZSkVIRBFtlqxUZdodLek6s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZGFpbHlyZXZz/LmNvbS8wMDAwL3Yz/L0ZvcmQvNjNlYTM5/NDc4MmY2YjJlODNj/ZDhmYjAyLzIwMjMt/ZXZlcmVzdC10aXRh/bml1bS1mb3JkLW1t/aXM0MG9lNDlzbThx/ZmtpLmpwZWc"
+    },
+    {
+        "id": 17,
+        "name": "Everest Sport",
+        "brand": "Ford",
+        "year": 2023,
+        "price": 55000,
+        "warranty": "5 years / 150,000 km",
+        "imageUrl": "https://imgs.search.brave.com/nPBUYCFb3Lsm2qiquMycc9HCwGgvgSOFVgyEI0_XuYI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZGFpbHlyZXZz/LmNvbS8wMDAwL3Yz/L0ZvcmQvNjNlYTM4/ZTQ4MmY2YjJlODNj/ZDhlZWZiLzIwMjMt/ZXZlcmVzdC1zcG9y/dC1mb3JkLTI5OXlj/M2xsbGxwMGZsaDJx/bTBjYWJhLmpwZWc"
+    },
+    {
+        "id": 18,
+        "name": "Territory",
+        "brand": "Ford",
+        "year": 2023,
+        "price": 33000,
+        "warranty": "5 years / 150,000 km",
+        "imageUrl": "https://imgs.search.brave.com/LS37F5_Ompr2RwpScF2rFZQaQJm7nHCHGXMkYFOa1MI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudG9wZ2Vhci5j/b20ucGgvdG9wZ2Vh/ci9pbWFnZXMvMjAy/My8wNC8xMy8yMDIz/LWZvcmQtdGVycml0/b3J5LXdlYi0wMi0x/NjgxMzUwMDk4Lmpw/Zw"
+    },
+    {
+        "id": 19,
+        "name": "CR-V",
+        "brand": "Honda",
+        "year": 2023,
+        "price": 42000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/RL3hGvQTP_-4b1ymNnrm330nvOdTbZZkb7cfvpbc4Es/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcy/LmNhcm1heC5jb20v/YXNzZXRzLzcwMjcx/NDI4L2hlcm8uanBn/P3dpZHRoPTgwMA"
+    },
+    {
+        "id": 20,
+        "name": "Civic",
+        "brand": "Honda",
+        "year": 2023,
+        "price": 36000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/pfG6iYAzoKoQjiAFzSpLgNd-1ZilBYzJ0s_Fp98Oexo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZGNz/c2wuaWJzcnYubmV0/L2F1dG9kYXRhL2lt/YWdlcy8_aW1nPUNE/Q18yMDIzSE9DMTgw/MDIxLmpwZyZ3aWR0/aD01MzY"
+    },
+    {
+        "id": 21,
+        "name": "HR-V",
+        "brand": "Honda",
+        "year": 2023,
+        "price": 32000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/htxF7HUFJveV3BmsfRG4BzRg00XusEo1T22eaqxD5K4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF0/Zm9ybS5jc3RhdGlj/LWltYWdlcy5jb20v/eGxhcmdlL2luL3Yy/L3N0b2NrX3Bob3Rv/cy9kMzI2ZjAyOC04/NjU1LTQ0OWYtYjAx/My05ZTgzZWFhYWVi/MTUvM2RlMDA5ZGQt/MmIwOS00NGU2LWE5/NjEtYjg2MGE2MWZh/M2Y3LnBuZw"
+    },
+    {
+        "id": 22,
+        "name": "City",
+        "brand": "Honda",
+        "year": 2023,
+        "price": 26000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/Ax67bBkpTgdLoP2pxvDFSvYUp3GJ5xdPaf3Cq6Ofyxw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bW90b3JiZWFtLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/My1Ib25kYS1DaXR5/LUZhY2VsaWZ0Lmpw/Zw"
+    },
+    {
+        "id": 23,
+        "name": "BR-V",
+        "brand": "Honda",
+        "year": 2023,
+        "price": 28000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/g9qerbln0j-Pdl0N1gm3WnnN-4yPJ2Awbz5GeWUvMEM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9kMXRq/eWxiaHN3cm8ydS5j/bG91ZGZyb250Lm5l/dC9pbWFnZXMvcG9z/dHMvcG9zdDIzODYw/LmpwZw"
+    },
+    {
+        "id": 24,
+        "name": "Accord",
+        "brand": "Honda",
+        "year": 2022,
+        "price": 45000,
+        "warranty": "3 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/LbUMZ5VD9akr11y0YPy9nFlxHauUSD3XU5bkhOT9ffQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZGNz/c2wuaWJzcnYubmV0/L2F1dG9kYXRhL2lt/YWdlcy8_aW1nPVVT/RDEwSE9DMDExRTAy/MTAwMS5qcGcmd2lk/dGg9NTM2"
+    },
+    {
+        "id": 25,
+        "name": "Tucson",
+        "brand": "Hyundai",
+        "year": 2023,
+        "price": 36000,
+        "warranty": "5 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/v4jl7IQdvtCZdA9nT4yvXzpE44wAXminQ_A4dECCc1g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZGNz/c2wuaWJzcnYubmV0/L2F1dG9kYXRhL2lt/YWdlcy8_aW1nPUNE/Q18yMDIzSFlTMjEw/MDUwLmpwZyZ3aWR0/aD01MzY"
+    },
+    {
+        "id": 26,
+        "name": "Santa Fe",
+        "brand": "Hyundai",
+        "year": 2023,
+        "price": 49000,
+        "warranty": "5 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/DJhi2sWHi9v6S6KoKsYPA6xmiEATXjdDqqVlbUSOofE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZGNz/c2wuaWJzcnYubmV0/L2F1dG9kYXRhL2lt/YWdlcy8_aW1nPUNE/Q18yMDIzSFlTMDEw/MTI5LmpwZyZ3aWR0/aD01MzY"
+    },
+    {
+        "id": 27,
+        "name": "Palisade",
+        "brand": "Hyundai",
+        "year": 2023,
+        "price": 60000,
+        "warranty": "5 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/eOA6aZtUcbQUPLIonCT9ohDqrK7NUXCpadVO0dmYKpQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/bW90b3JiaXNjdWl0/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMi8wNC9Gcm9u/dC1hbmdsZS12aWV3/LW9mLWRhcmstZ3Jh/eS0yMDIzLUh5dW5k/YWktUGFsaXNhZGUt/aGlnaGxpZ2h0aW5n/LWl0cy1yZWxlYXNl/LWRhdGUtYW5kLXBy/aWNlLmpwZw"
+    },
+    {
+        "id": 28,
+        "name": "Creta",
+        "brand": "Hyundai",
+        "year": 2023,
+        "price": 27000,
+        "warranty": "5 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/I_1TTAdQheoYywxDcwCn99OmQRZSxhNkSjfhZ8kSgjM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWdk/LWN0LmFlcGxjZG4u/Y29tLzY2NHg0MTUv/bi94cWtjczBiXzE2/NDE3MDMuanBnP3E9/ODA"
+    },
+    {
+        "id": 29,
+        "name": "Stargazer",
+        "brand": "Hyundai",
+        "year": 2023,
+        "price": 25000,
+        "warranty": "5 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/c1FV5i2-TaglXxWaEppWpaxz8N3ttKJJltYsfqNnxFk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudG9wZ2Vhci5j/b20ucGgvdG9wZ2Vh/ci9pbWFnZXMvMjAy/My8wNy8yNS9oeXVu/ZGFpLXN0YXJnYXpl/ci1nbHMtcHJlbWl1/bS0yMDIzLXJldmll/dy01LTE2OTAyNTI2/MDEuanBn"
+    },
+    {
+        "id": 30,
+        "name": "Elantra",
+        "brand": "Hyundai",
+        "year": 2023,
+        "price": 29000,
+        "warranty": "5 years / 100,000 km",
+        "imageUrl": "https://imgs.search.brave.com/Hyjh7ufyuTztPCMokX6fmSQzTQhIdiPYn1JNnWcnWWc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZGNz/c2wuaWJzcnYubmV0/L2F1dG9kYXRhL2lt/YWdlcy8_aW1nPUNE/Q18yMDIzSFlDMzUw/MDAxLmpwZyZ3aWR0/aD01MzY"
+    }
+]
