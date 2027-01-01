@@ -12,7 +12,7 @@ function CarListing() {
   const [brand, setBrand] = useState("");
 
   useEffect(() => {
-    fetch("/Data.json")
+    fetch("/public/Data.json")
       .then((res) => {
         if (!res.ok) throw new Error("Failed to load data");
         return res.json();
